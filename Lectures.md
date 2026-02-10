@@ -7,4 +7,6 @@
 |   3     | Tseitin's Transformers, SAT Internals, Modeling Systems [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Lecture3_and_4.propositional-sat.pdf)   |  |
 |   4     | Propositional Logic and intro FOL [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Lecture3_and_4.propositional-sat.pdf)   |  |
 |   5     | First-Order Logic and Theories 1 [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Lecture_5_first-order-theories.pdf)   |  |
+|   6     | First-Order Logic and Theories (Equality and UFs) [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Lecture_5_uf.pdf)   |  |
+
 
