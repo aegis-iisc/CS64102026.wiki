@@ -13,7 +13,7 @@
 |   9    | Model Checking, Modeling Sequential Systems [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/model_checking_2.pdf)   | [PMC] Chapter 2 |
 |   11    | Model Checking, Modeling Concurrent Systems, Handshaking [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/model_checking_3.pdf)   | [PMC] Chapter 2 |
 |   12    | Model Checking, Modeling Concurrent Systems, Channels [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/model_checking_4.pdf)   | [PMC] Chapter 2 |
-|   12    | Introduction to Type Systems [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Tyes_1.pdf)   | [TAPL] Chapter 1 and 3 |
+|   13    | Introduction to Type Systems [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Tyes_1.pdf)   | [TAPL] Chapter 1 and 3 |
 
 
 
