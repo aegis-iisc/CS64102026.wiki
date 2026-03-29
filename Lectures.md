@@ -15,7 +15,7 @@
 |   12    | Model Checking, Modeling Concurrent Systems, Channels [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/model_checking_4.pdf)   | [PMC] Chapter 2 |
 |   13    | Introduction to Type Systems [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Types_1.pdf)   | [TAPL] Chapter 1 and 3 |
 |   14    | Lambda Calculus [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Types_2.pdf)   | [TAPL] Chapter 3,5 |
-
+|   15    | Type Systems Introduction, Typed Arithmetic, and STLC [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Types_3.pdf)   | [TAPL] Chapter 5, 8
 
 
 
