@@ -19,6 +19,10 @@
 |   15    |  Derived Forms and Extensions [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/Types4.pdf)   | [TAPL] Chapter 11
 |   16    | Subtyping [slides](https://github.com/aegis-iisc/CS64102026/blob/main/Lectures/types5.pdf)   | [TAPL] Chapter 15, 16
 |   17    | Curry-Howard Correspondence [Reading 1](https://cs3110.github.io/textbook/chapters/adv/curry-howard.html), [Reading 2](https://dl.acm.org/doi/fullHtml/10.1145/2699407)   | [In-depth,Book](https://disi.unitn.it/~bernardi/RSISE11/Papers/curry-howard.pdf)
+|   18    | Refinement Types [Reading 1](https://goto.ucsd.edu/~rjhala/liquid/liquid_types.pdf), [LH Tutorial](https://liquid.kosmikus.org/03-sets.html#/uninterpreted-functions)   | [In-depth,Book](https://arxiv.org/pdf/2010.07763)
+|   19    | Refinement Types, Introduction Lean and Dependent Types [Recent Talk on the Topic by the Instructor](https://youtu.be/Xc2slYd0MUM?t=24100))
+
+
 
 
 
